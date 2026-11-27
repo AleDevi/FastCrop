@@ -21,13 +21,15 @@ Typical session: **hover → Enter → hover → Enter → …**
 **Easiest:** download `Fast_Crop.jar` from the [latest release](../../releases/latest), copy it into
 `Fiji.app/plugins/` and restart Fiji. It appears as **Plugins › Fast Crop**.
 
-**From the source:** copy `Fast_Crop.java` into `Fiji.app/plugins/` and restart Fiji, or open it in
+**From the source:** copy `Fast_Crop.java` into `Fiji.app/plugins/` or `imageJ/plugins` and restart Fiji/ImageJ, or open it in
 **File › New › Script…**, set the language to **Java** and choose **Run › Compile and Run**.
 
 **Build the jar yourself:**
 ```
 javac -cp /path/to/Fiji.app/jars/ij-1.54*.jar -d build Fast_Crop.java
 cd build && jar cf ../Fast_Crop.jar *.class
+
+...Same for ImageJ
 ```
 
 ## Use
